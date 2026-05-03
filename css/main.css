@@ -1,0 +1,29 @@
+form label {
+  font-weight: bold;
+}
+
+body {
+  font-family: "Pangolin", cursive;
+  background-color: #eef1ee;
+  color: #070707;
+}
+
+nav ul > li {
+  display: inline;
+  margin-right: 15px;
+}
+
+a[title] {
+  color: #0bc0e9;
+  text-decoration: none;
+}
+
+footer {
+  text-align: center;
+  padding: 10px;
+}
+
+p {
+  padding: 10px;
+  margin: 10px;
+}
